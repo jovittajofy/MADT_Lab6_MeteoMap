@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">Meteo žemėlapis</string>
+    <string name="title_login">Prisijungimas</string>
+    <string name="title_map">Meteo.lt vietovės</string>
+
+    <!-- Login -->
+    <string name="login_subtitle">Prisijunkite, kad žemėlapyje matytumėte Meteo.lt orų vietoves</string>
+    <string name="hint_email">El. paštas</string>
+    <string name="hint_password">Slaptažodis</string>
+    <string name="action_sign_in">Prisijungti</string>
+    <string name="action_create_account">Sukurti paskyrą</string>
+    <string name="error_email_empty">Įveskite el. pašto adresą</string>
+    <string name="error_email_invalid">Įveskite teisingą el. pašto adresą</string>
+    <string name="error_password_empty">Įveskite slaptažodį</string>
+    <string name="error_password_too_short">Slaptažodį turi sudaryti bent %1$d simboliai</string>
+    <string name="error_auth_invalid_credentials">Neteisingas el. paštas arba slaptažodis</string>
+    <string name="error_auth_email_in_use">Paskyra su šiuo el. paštu jau egzistuoja</string>
+    <string name="error_auth_weak_password">Slaptažodis per silpnas</string>
+    <string name="error_auth_network">Nepavyko prisijungti prie autentifikavimo paslaugos</string>
+    <string name="error_auth_too_many_requests">Per daug bandymų. Bandykite vėliau</string>
+    <string name="error_auth_generic">Autentifikuoti nepavyko</string>
+
+    <!-- Map and filters -->
+    <string name="label_division">Savivaldybė</string>
+    <string name="filter_all_divisions">Visos savivaldybės</string>
+    <string name="hint_search_name">Ieškoti pagal vietovės pavadinimą</string>
+    <plurals name="places_shown">
+        <item quantity="one">Rodoma %1$d iš %2$d vietovių</item>
+        <item quantity="few">Rodomos %1$d iš %2$d vietovių</item>
+        <item quantity="many">Rodoma %1$d iš %2$d vietovių</item>
+        <item quantity="other">Rodoma %1$d iš %2$d vietovių</item>
+    </plurals>
+    <string name="action_refresh">Atnaujinti</string>
+    <string name="action_sign_out">Atsijungti</string>
+    <string name="action_retry">Bandyti dar kartą</string>
+    <string name="action_close_details">Uždaryti vietovės informaciją</string>
+    <string name="error_network">Nepavyko atsisiųsti Meteo.lt duomenų. Patikrinkite interneto ryšį</string>
+    <string name="error_data">Meteo.lt grąžino duomenis, kurių nepavyko nuskaityti</string>
+    <string name="error_not_signed_in">Norėdami įkelti orų duomenis, turite prisijungti</string>
+    <string name="error_unexpected">Įkeliant duomenis įvyko netikėta klaida. Bandykite dar kartą</string>
+
+    <!-- Forecast -->
+    <string name="forecast_loading">Įkeliama prognozė…</string>
+    <string name="error_forecast_empty">Šiai vietovei prognozės nėra</string>
+    <string name="forecast_time">Prognozė: %1$s</string>
+    <string name="forecast_temperature">Temperatūra %1$.1f °C</string>
+    <string name="forecast_temperature_feels_like">Temperatūra %1$.1f °C, jutiminė %2$.1f °C</string>
+    <string name="forecast_wind">Vėjas %1$.1f m/s</string>
+    <string name="forecast_wind_with_gusts">Vėjas %1$.1f m/s, gūsiai iki %2$.1f m/s</string>
+    <string name="forecast_humidity">Drėgmė %1$.0f %%</string>
+    <string name="forecast_precipitation">Krituliai %1$.1f mm</string>
+
+    <!-- Meteo.lt condition codes -->
+    <string name="condition_clear">Giedra</string>
+    <string name="condition_partly_cloudy">Mažai debesuota</string>
+    <string name="condition_cloudy_with_sunny_intervals">Debesuota su pragiedruliais</string>
+    <string name="condition_cloudy">Debesuota</string>
+    <string name="condition_light_rain">Nedidelis lietus</string>
+    <string name="condition_rain">Lietus</string>
+    <string name="condition_heavy_rain">Smarkus lietus</string>
+    <string name="condition_thunder">Perkūnija</string>
+    <string name="condition_isolated_thunderstorms">Trumpas lietus su perkūnija</string>
+    <string name="condition_thunderstorms">Lietus su perkūnija</string>
+    <string name="condition_heavy_rain_with_thunderstorms">Smarkus lietus su perkūnija</string>
+    <string name="condition_light_sleet">Nedidelė šlapdriba</string>
+    <string name="condition_sleet">Šlapdriba</string>
+    <string name="condition_freezing_rain">Lijundra</string>
+    <string name="condition_hail">Kruša</string>
+    <string name="condition_light_snow">Nedidelis sniegas</string>
+    <string name="condition_snow">Sniegas</string>
+    <string name="condition_heavy_snow">Smarkus sniegas</string>
+    <string name="condition_fog">Rūkas</string>
+    <string name="condition_unknown">Oro sąlygos nežinomos</string>
+</resources>

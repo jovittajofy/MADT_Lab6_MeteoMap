@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Meteo Map</string>
+    <string name="title_login">Sign in</string>
+    <string name="title_map">Meteo.lt places</string>
+
+    <!-- Login -->
+    <string name="login_subtitle">Sign in to see Meteo.lt weather places on the map</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="action_sign_in">Sign in</string>
+    <string name="action_create_account">Create account</string>
+    <string name="error_email_empty">Enter your email</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_password_empty">Enter your password</string>
+    <string name="error_password_too_short">The password must have at least %1$d characters</string>
+    <string name="error_auth_invalid_credentials">Wrong email or password</string>
+    <string name="error_auth_email_in_use">An account with this email already exists</string>
+    <string name="error_auth_weak_password">The password is too weak</string>
+    <string name="error_auth_network">No connection to the authentication service</string>
+    <string name="error_auth_too_many_requests">Too many attempts. Try again later</string>
+    <string name="error_auth_generic">Authentication failed</string>
+
+    <!-- Map and filters -->
+    <string name="label_division">Administrative division</string>
+    <string name="filter_all_divisions">All divisions</string>
+    <string name="hint_search_name">Search by place name</string>
+    <plurals name="places_shown">
+        <item quantity="one">%1$d of %2$d places shown</item>
+        <item quantity="other">%1$d of %2$d places shown</item>
+    </plurals>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_close_details">Close place details</string>
+    <string name="error_network">Could not download data from Meteo.lt. Check your internet connection</string>
+    <string name="error_data">Meteo.lt returned data that could not be read</string>
+    <string name="error_not_signed_in">You must be signed in to load weather data</string>
+    <string name="error_unexpected">Something went wrong while loading the data. Try again</string>
+
+    <!-- Forecast -->
+    <string name="forecast_loading">Loading forecast…</string>
+    <string name="error_forecast_empty">No forecast is available for this place</string>
+    <string name="forecast_time">Forecast for %1$s</string>
+    <string name="forecast_temperature">Temperature %1$.1f °C</string>
+    <string name="forecast_temperature_feels_like">Temperature %1$.1f °C, feels like %2$.1f °C</string>
+    <string name="forecast_wind">Wind %1$.1f m/s</string>
+    <string name="forecast_wind_with_gusts">Wind %1$.1f m/s, gusts up to %2$.1f m/s</string>
+    <string name="forecast_humidity">Humidity %1$.0f %%</string>
+    <string name="forecast_precipitation">Precipitation %1$.1f mm</string>
+
+    <!-- Meteo.lt condition codes -->
+    <string name="condition_clear">Clear</string>
+    <string name="condition_partly_cloudy">Partly cloudy</string>
+    <string name="condition_cloudy_with_sunny_intervals">Cloudy with sunny intervals</string>
+    <string name="condition_cloudy">Cloudy</string>
+    <string name="condition_light_rain">Light rain</string>
+    <string name="condition_rain">Rain</string>
+    <string name="condition_heavy_rain">Heavy rain</string>
+    <string name="condition_thunder">Thunder</string>
+    <string name="condition_isolated_thunderstorms">Isolated thunderstorms</string>
+    <string name="condition_thunderstorms">Thunderstorms</string>
+    <string name="condition_heavy_rain_with_thunderstorms">Heavy rain with thunderstorms</string>
+    <string name="condition_light_sleet">Light sleet</string>
+    <string name="condition_sleet">Sleet</string>
+    <string name="condition_freezing_rain">Freezing rain</string>
+    <string name="condition_hail">Hail</string>
+    <string name="condition_light_snow">Light snow</string>
+    <string name="condition_snow">Snow</string>
+    <string name="condition_heavy_snow">Heavy snow</string>
+    <string name="condition_fog">Fog</string>
+    <string name="condition_unknown">Conditions unknown</string>
+</resources>

@@ -1,0 +1,1 @@
+Android app in Java (MADT Lab 6): sign in with Firebase Email/Password, then see the Meteo.lt weather forecast places on an OpenStreetMap (osmdroid) map of Lithuania. Filter by division and name, tap a place for the current forecast. Only signed-in users can call the API; texts in English and Lithuanian.

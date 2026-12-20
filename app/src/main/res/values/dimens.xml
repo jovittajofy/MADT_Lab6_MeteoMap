@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="item_spacing">8dp</dimen>
+    <dimen name="point_radius">5dp</dimen>
+    <dimen name="point_cell_size">12dp</dimen>
+    <dimen name="selected_point_stroke">3dp</dimen>
+    <dimen name="point_label_text_size">12sp</dimen>
+</resources>
